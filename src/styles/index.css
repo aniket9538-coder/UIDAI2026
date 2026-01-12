@@ -1,0 +1,36 @@
+/* Global page spacing */
+.page-container {
+  padding: 16px 28px;
+}
+
+/* Header spacing */
+.page-header {
+  margin-bottom: 20px;
+}
+
+/* Map wrapper fix */
+.map-wrapper {
+  height: 500px;   /* IMPORTANT */
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Filters card */
+.filter-card {
+  background: rgb(253, 252, 252);
+  border-radius: 12px;
+  padding: 19px;
+  margin-bottom: 16px;
+}
+
+/* Layer legend */
+.map-legend {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  z-index: 1000;
+}
